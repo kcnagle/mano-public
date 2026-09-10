@@ -1,3 +1,5 @@
+**Note: Mano is currently paused. These are historical materials, not an active pitch.**
+
 # Mano (Public)
 
 This repo contains selected public assets for [Mano](https://www.joinmano.com), a job platform designed to help day laborers and employers connect through digital tools, nonprofit validation, and QR-based check-ins.
@@ -11,5 +13,5 @@ This repo contains selected public assets for [Mano](https://www.joinmano.com), 
 
 ## More
 
-Visit [joinmano.com](https://www.joinmano.com)  
+Visit [joinmano.com](https://www.joinmano.com)
 Contact: [hello@joinmano.com](mailto:hello@joinmano.com)
